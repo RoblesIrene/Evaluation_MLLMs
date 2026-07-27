@@ -3,17 +3,16 @@ import json
 import pandas as pd
 
 # Read the propmts from the json file
-with open('prompts.json') as file:
+with open('prompts_small_test.json') as file:
     prompts = json.load(file)
 
 # List with the models to test
 models = [
+    'mlx-community/deepseek-vl2-small-4bit',
+    'mlx-community/gemma-3-4b-it-8bit',
     'mlx-community/Qwen2.5-VL-7B-Instruct-8bit',
-    'mlx-community/Phi-3.5-vision-instruct-8bit',
     'mlx-community/MiniCPM-V-4.6-mxfp8',
-    'mlx-community/llava-v1.6-mistral-7b-4bit',
-    'mlx-community/Llama-3.2-11B-Vision-Instruct-8bit',
-    'vikhyatk/moondream2'
+    'mlx-community/llava-v1.6-mistral-7b-4bit'
 ]
 
 # List to save all the metrics for each image 
@@ -23,12 +22,14 @@ total_metrics = []
 for dict in prompts:
     index = dict['index']
     prompt = dict['question']
-    image = f'/Users/robles/Desktop/practicas/evaluation_mllms/Evaluation_MLLMs/images_supermarket/{index}.jpg'
+    image = f'/Users/robles/Desktop/practicas/evaluation_mllms/Evaluation_MLLMs/images_small_test/{index}.jpg'
     index_metrics = {}
     for model in models:
-        eval = Benckmark(model, prompt, 500, image)
-        mlx_model, mlx_processor, config  = eval.load_model()
-        prediction, time = eval.generate_answer(mlx_model, mlx_processor, config)
+        print(f'>>> Index: {index} | Model: {model}')
+        eval = Benckmark(model, prompt, 1000, image)
+        mlx_model, mlx_processor  = eval.load_model() # ponerlo fuera 
+        prediction, time = eval.generate_answer(mlx_model, mlx_processor)
+        print(f'---> Prediciton: {prediction}')
         index_metrics[model] = [prediction, time]
     total_metrics.append(index_metrics)
 
@@ -49,7 +50,7 @@ for i in total_metrics:
     cont_indexes += 1
 
 df_eval_mllms = pd.DataFrame(rows, columns = columns)
-df_eval_mllms.to_csv('eval_mllms', index = False)
+df_eval_mllms.to_csv('eval_mllms_small_test.csv', index = False)
 
 
 

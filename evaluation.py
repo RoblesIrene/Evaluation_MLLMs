@@ -3,6 +3,11 @@ from mlx_vlm.prompt_utils import apply_chat_template
 from mlx_vlm.utils import load_config
 import time 
 
+# Class for checking if the model sees the image
+class ImageNotDetected(Exception):
+    'The model is not receiving the image'
+    pass
+
 
 class Benckmark:
 
@@ -31,11 +36,10 @@ class Benckmark:
 
         MODEL_ID = self.model
         model, processor = load(MODEL_ID)
-        config = load_config(MODEL_ID)
-        return model, processor, config 
+        return model, processor
 
 
-    def generate_answer(self, model, processor, config): 
+    def generate_answer(self, model, processor): 
         '''
         Generate an answer given the prompt and the image
 
@@ -46,22 +50,37 @@ class Benckmark:
         
         '''
         
-        # Set min_pixels and max_pixels
-        processor.image_processor.max_pixels = 1280*28*28
-        processor.image_processor.min_pixels = 256*28*28
+        # Set min_pixels and max_pixels for the Qwen model 
+        if self.model == 'mlx-community/Qwen2.5-VL-7B-Instruct-8bit':
+            processor.image_processor.max_pixels = 1280*28*28
+            processor.image_processor.min_pixels = 256*28*28
 
-        # Apply chat template (manage LlaVa template)
-        if self.model == 'mlx-community/llava-v1.6-mistral-7b-4bit':
+        # Apply chat template (manage LlaVa and DeepSeek template)
+        if self.model == 'mlx-community/llava-v1.6-mistral-7b-4bit' or self.model == 'mlx-community/deepseek-vl2-small-4bit':
             formatted_prompt = processor.tokenizer.apply_chat_template(
-                [{'role': 'user',
-                'content': f'<image>\n{self.prompt}'}],
+                [{'role': 'user', 'content': f'<image>\n{self.prompt}'}],
                 tokenize = False,
                 add_generation_prompt = True,
             )
+            # Count the tokens of the image
+            token_image = formatted_prompt.count('<image>')
+            # Check if the model is receiving the image
+            if token_image != 1:
+                raise ImageNotDetected(
+                    f'The model {self.model} is not receiving the image'
+                )
+        # Assign roles for the other models
         else: 
-            formatted_prompt = apply_chat_template(
-                processor, config, self.prompt, num_images = 1
-            )
+            messages = [
+                {'role': 'system', 'content': 'You are a helpful AI assistant'},
+                {'role': 'user', 'content':[
+                    {'type': 'image', 'image': self.image},
+                    {'type': 'text', 'text': self.prompt}
+                ]
+                }
+            ]
+
+            formatted_prompt = processor.apply_chat_template(messages, tokenize = False, add_generation_prompt = True, num_images = 1)
 
         # Obtain response and show it
         start_time = time.time()
