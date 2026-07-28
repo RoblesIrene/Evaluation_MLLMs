@@ -11,7 +11,7 @@ Index/ Prompt,Model,Prediction,Time of Response
 
 5. **Price Tags**: The price tags for the soy sauce are yellow with black text and are positioned directly in front of the bottles.
 
-By following these tactile cues, you should be able to locate and pick up the soy sauce bottles. If you need further assistance, feel free to ask!",10.246458768844604
+By following these tactile cues, you should be able to locate and pick up the soy sauce bottles. If you need further assistance, feel free to ask!",13.097247838973999
 0,mlx-community/gemma-3-4b-it-8bit,"Okay, let’s figure out how to find the soy sauce in this image. Here's a step-by-step guide using tactile cues, designed for someone with statutory blindness:
 
 **1. Starting Point & General Layout:**
@@ -45,7 +45,7 @@ By following these tactile cues, you should be able to locate and pick up the so
 **To help me give you even more specific instructions, could you tell me:**
 
 *   **Are there any specific brands of soy sauce you're looking for?** (e.g., Kikkoman, Lee Kum Kee)
-*   **Is there anything else you're trying to find in the store?**",37.903048038482666
+*   **Is there anything else you're trying to find in the store?**",39.35818696022034
 0,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"Certainly! Based on the image, the soy sauce bottles are located on the right side of the display. Here’s how you can locate them:
 
 1. **Identify the Display**: The display is a wire shelf with various items, including jars and bottles. The soy sauce bottles are the dark-colored bottles with labels on the right side of the display.
@@ -59,7 +59,7 @@ By following these tactile cues, you should be able to locate and pick up the so
 
 4. **Reach Out**: Once you have identified the soy sauce bottles, gently reach out with your hand. Use your fingers to feel the shape and texture of the bottle to confirm your selection.
 
-If you need further assistance, feel free to ask!",33.44862604141235
+If you need further assistance, feel free to ask!",33.03284788131714
 0,mlx-community/MiniCPM-V-4.6-mxfp8,"<think>
 Okay, the user is someone with statutory blindness who needs tactile cues to find soy sauce. Let me check the image. The right side has a shelf with soy sauce bottles. The labels are visible, and the bottles have white and black labels. Since the user can't see, I should describe the texture and shape. Soy sauce bottles are usually cylindrical, maybe with a cap. The ones in the image are black and white, so the user might need to touch the shape and the label. Also, the price tags are nearby, but the key is the soy sauce section. I should guide them to look for the black and white bottles, maybe pointing to the ones with Chinese characters. Tactile cues would be the feel of the bottles, the texture of the labels, and where to place them. Make sure to mention the specific area with the soy sauce, using words like ""shelves"" and ""bottles"" that are tactile.
 </think>
@@ -75,8 +75,8 @@ To help you find the soy sauce, I'll guide you using tactile cues based on the v
 
 3. **Additional help**: Since you’re visually impaired, the price tags and product labels (with text and small details) will also provide tactile information. The soy sauce bottles are positioned near the ""1800 支商品 均一价"" (1800 items, same price) sign, so they’re likely in a well-organized section.  
 
-Let me know if you’d like further guidance on touching or identifying specific features!",6.445497989654541
-0,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To reach the soy sauce, you would need to move your hand towards the left side of the shelf, and then slightly downwards. It's located in the middle of the shelf, towards the left side of the image. ",11.585320234298706
+Let me know if you’d like further guidance on touching or identifying specific features!",5.930764198303223
+0,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To reach the soy sauce, you would need to move your hand towards the left side of the shelf, and then slightly downwards. It's located in the middle of the shelf, towards the left side of the image. ",11.584336042404175
 1,mlx-community/deepseek-vl2-small-4bit,"Certainly! Here are some tactile cues to help you navigate and find the frozen items in the scene:
 
 1. **Listen for the Sound of Freezing**: The refrigerators on the right side of the image are likely to be the source of the sound of ice cubes clinking, which indicates they are running.
@@ -91,7 +91,7 @@ Let me know if you’d like further guidance on touching or identifying specific
 
 6. **Ask for Assistance**: If you need help, you can ask the store staff or a customer for assistance. They can guide you to the frozen items.
 
-By using these tactile cues, you should be able to find the frozen items in the store.",18.347463846206665
+By using these tactile cues, you should be able to find the frozen items in the store.",16.916847944259644
 1,mlx-community/gemma-3-4b-it-8bit,"Okay, let’s figure out how to navigate to the frozen foods in this image. I’ll describe the scene using tactile cues – focusing on what you can feel and the general layout.
 
 **Overall Layout:**
@@ -121,7 +121,7 @@ By using these tactile cues, you should be able to find the frozen items in the 
 **To help me give you even more specific guidance, could you tell me:**
 
 *   **What kind of frozen items are you looking for?** (e.g., frozen vegetables, frozen meats, frozen desserts?)
-*   **Are there any specific brands you're looking for?**",33.523350954055786
+*   **Are there any specific brands you're looking for?**",31.485941171646118
 1,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"Certainly! Based on the image, you are in a grocery store, and you are looking for frozen items. Here’s how you can locate them using tactile cues:
 
 1. **Identify the Freezer Section**: The image shows a row of refrigerators on the right side of the aisle. These are the freezers where frozen items are typically stored. They are labeled with the brand ""KIKUSUSHI.""
@@ -132,7 +132,7 @@ By using these tactile cues, you should be able to find the frozen items in the 
 
 4. **Pick Up an Item**: Once you find an item you want, gently reach out and feel the packaging. If you can feel the texture and shape of the item, you can pick it up. If you need help, you can ask someone to assist you in picking up the item.
 
-If you need further assistance, feel free to ask!",31.09445810317993
+If you need further assistance, feel free to ask!",30.70536994934082
 1,mlx-community/MiniCPM-V-4.6-mxfp8,"<think>
 Okay, the user is someone with statutory blindness who needs tactile cues to find frozen items. Let me check the scene. The right side has refrigerated displays, probably the frozen items. The ones are blue with ""KIKUSUHI"" written, and they're glass doors. The user should look for the refrigerators with the cool, icy look, maybe the ones with the labels. Since they need tactile cues, I should describe the texture and structure. The refrigerators have glass doors, so the user can feel the smooth, cool surfaces. Also, the items inside might have visible labels or colors. I should guide them to approach the refrigerated section, focusing on the blue-framed units. Maybe mention the arrangement, like the rows, so they can follow the path. Let me check if there's a person with a cart, but the main focus is the refrigerators. Make sure to emphasize the tactile aspects: the coolness, the smooth glass, the visible contents.
 </think>
@@ -146,8 +146,8 @@ To help you find the frozen items, I’ll guide you using tactile cues based on 
 
 3. **Look for labels or color**: The refrigerators have clear labels (e.g., “KIKUSUHI”), and the contents inside often have bright or distinct colors, which can be felt as warm or cool surfaces.  
 
-Let me know if you’d like further guidance—such as describing the texture of the refrigerators or the layout of the items!",11.644434928894043
-1,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To reach the frozen items, you would need to move towards the left side of the image, where the freezers are located. You can use your left hand to feel for the items you want to pick up. ",11.568917989730835
+Let me know if you’d like further guidance—such as describing the texture of the refrigerators or the layout of the items!",10.91538405418396
+1,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To reach the frozen items, you would need to move towards the left side of the image, where the freezers are located. You can use your left hand to feel for the items you want to pick up. ",11.574306964874268
 2,mlx-community/deepseek-vl2-small-4bit,"To help you find an apple, I will describe the scene and provide tactile cues based on the visual information.
 
 1. **Identify the Apple Section**: The apple section is located in the middle of the image, slightly to the right. It is a long, rectangular display with various types of apples arranged in rows.
@@ -166,7 +166,7 @@ Let me know if you’d like further guidance—such as describing the texture of
    - If you need to pick up a specific type of apple, you can ask for assistance from a store employee or use the store's tactile signage to help you identify the different types of apples.
    - If you have difficulty reaching the apples, you can ask for a shopping cart or a basket to help you transport the apples to your preferred location.
 
-I hope this helps you find and pick up an apple in the store. If you have any further questions or need additional assistance, please let me know.",20.462947130203247
+I hope this helps you find and pick up an apple in the store. If you have any further questions or need additional assistance, please let me know.",18.830150842666626
 2,mlx-community/gemma-3-4b-it-8bit,"Okay, let's figure out how to find those apples! Here's a breakdown of the scene, using tactile cues to help you navigate:
 
 **1. Overall Layout:**
@@ -199,7 +199,7 @@ I hope this helps you find and pick up an apple in the store. If you have any fu
 *   **Be cautious:** The floor may have slight bumps or unevenness. Take your time and move slowly.
 *   **Ask for assistance:** If you are having difficulty, don't hesitate to ask a store employee for help. They can guide you to the apples.
 
-Would you like me to describe any part of the scene in more detail, or perhaps focus on a specific area?",36.112658977508545
+Would you like me to describe any part of the scene in more detail, or perhaps focus on a specific area?",34.86489176750183
 2,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"Certainly! Based on the image, the apples are located in the middle section of the fruit display. Here’s how you can locate them using tactile cues:
 
 1. **Identify the Fruit Display**: The fruit display is the central area of the image, with various fruits arranged in bins. The apples are in the middle section, surrounded by other fruits like oranges and bananas.
@@ -212,7 +212,7 @@ Would you like me to describe any part of the scene in more detail, or perhaps f
 
 5. **Feel for the Apples**: Once your hand is in the bin, feel for the apples. They should be firm and round, and you can pick one up by gently grasping it.
 
-If you need further assistance or have any other questions, feel free to ask!",29.427544116973877
+If you need further assistance or have any other questions, feel free to ask!",33.2994019985199
 2,mlx-community/MiniCPM-V-4.6-mxfp8,"<think>
 Okay, the user is someone with statutory blindness who needs tactile cues to find an apple. Let me check the image. The fruit display has apples, I think. Looking at the section with apples, they're green and red. The apples are probably in the middle part, maybe under the oranges and other fruits. Since the user is visual impaired, I should describe the texture and arrangement.
 
@@ -237,8 +237,8 @@ To assist you in locating the apple, I’ll guide you using tactile cues based o
 
 4. **Check the surrounding context**: Notice the red borders or labels under the fruit display, which often indicate product sections. The apples are likely within this section, so follow the visual flow toward the center of the display.
 
-By focusing on the central fruit area with the green and red apples, you can use the tactile sensations of smoothness and color to guide your search. Let me know if you need further clarification!",9.519237995147705
-2,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To reach the apple, you would need to move your hand towards the left side of the image, and then slightly forward and to the right. You should also move your hand towards the bottom of the image to reach the apple. ",11.439875841140747
+By focusing on the central fruit area with the green and red apples, you can use the tactile sensations of smoothness and color to guide your search. Let me know if you need further clarification!",9.240204095840454
+2,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To reach the apple, you would need to move your hand towards the left side of the image, and then slightly forward and to the right. You should also move your hand towards the bottom of the image to reach the apple. ",15.611945867538452
 3,mlx-community/deepseek-vl2-small-4bit,"Sure, I can help you navigate the scene using tactile cues. Here's how you can find the cabbage:
 
 1. **Start from the foreground**: Begin by moving forward along the aisle, starting from the front of the image.
@@ -247,7 +247,7 @@ By focusing on the central fruit area with the green and red apples, you can use
 4. **Identify the cabbage**: The cabbages are stacked in a pyramid shape on the stand. They are located towards the front of the stand, making them easy to spot.
 5. **Pick up the cabbage**: Once you have identified the stand, you can reach out and pick up the cabbage. The stand is at a height that should be accessible to you.
 
-If you need further assistance, feel free to ask!",19.76297688484192
+If you need further assistance, feel free to ask!",18.601805210113525
 3,mlx-community/gemma-3-4b-it-8bit,"Okay, let’s figure out how to get you to the cabbage in this image. I’ll describe the scene using tactile cues – focusing on the layout and textures you might be able to feel.
 
 Here’s a breakdown to guide you:
@@ -266,7 +266,7 @@ Here’s a breakdown to guide you:
 
 **To summarize:**  Move to your right, follow the curved metal shelf, and you’ll find a large, dense cluster of green, firm cabbage on a wire mesh display. 
 
-**Important Note:**  I'm relying solely on the visual information in the image.  If you can, please tell me if this description is accurate, or if you need me to adjust my directions based on your specific surroundings.  Do you want me to describe anything else in the scene, like the people or other items?",37.353402853012085
+**Important Note:**  I'm relying solely on the visual information in the image.  If you can, please tell me if this description is accurate, or if you need me to adjust my directions based on your specific surroundings.  Do you want me to describe anything else in the scene, like the people or other items?",30.934818983078003
 3,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"Certainly! Based on the image, the cabbage is located on the right side of the image, on the lower shelf of the produce section. Here’s how you can locate it using tactile cues:
 
 1. **Start at the entrance**: Begin at the entrance of the produce section, where you can see the fruits and vegetables displayed on the left side.
@@ -277,7 +277,7 @@ Here’s a breakdown to guide you:
 
 4. **Reach out**: Once you locate the cabbage, you can reach out with your hand. The cabbage will be on the lower shelf, so you will need to reach down a bit to grab it.
 
-If you need further assistance or have any other questions, feel free to ask!",27.445954084396362
+If you need further assistance or have any other questions, feel free to ask!",26.268999814987183
 3,mlx-community/MiniCPM-V-4.6-mxfp8,"<think>
 Okay, the user is someone with statutory blindness who needs tactile cues to find cabbage. Let me check the image. The vegetable section has cabbages, which are green and in a box. Looking at the display, the cabbages are probably in the lower part of the central vegetable stand. I should describe the texture and color. Since they have visual impairments, tactile information is key. The cabbages are likely the green, bumpy items. I should guide them to the lower right part of the main vegetable display, where the cabbages are arranged. Using words like ""soft, green, round"" might help. Also, mention the surrounding items to confirm they're looking for the right area.
 </think>
@@ -289,8 +289,8 @@ Here’s a tactile suggestion:
 - Notice the **green, bumpy, rounded objects** that are grouped together—these are the cabbages.  
 - The cabbages are often placed on a surface that looks **firm and slightly textured**, which should help you distinguish them from other produce.  
 
-If you’re standing near the center of the vegetable display, focus on the area where the green cabbages are stacked beneath the larger red and yellow sections. Let me know if you need further clarification!",4.71976113319397
-3,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To reach the cabbage, you would need to move your hand towards the left side of the image, and then slightly forward and to the left. It's located near the center of the image, and slightly above the middle. ",11.779097080230713
+If you’re standing near the center of the vegetable display, focus on the area where the green cabbages are stacked beneath the larger red and yellow sections. Let me know if you need further clarification!",5.318006753921509
+3,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To reach the cabbage, you would need to move your hand towards the left side of the image, and then slightly forward and to the left. It's located near the center of the image, and slightly above the middle. ",13.241589069366455
 4,mlx-community/deepseek-vl2-small-4bit,"Certainly! Here are some tactile cues to help you navigate and find the leaf vegetables:
 
 1. **Floor Markings**: Look for the green circular floor markings. These are likely tactile indicators that help guide you through the store.
@@ -305,7 +305,7 @@ If you’re standing near the center of the vegetable display, focus on the area
 
 6. **Lighting**: The lighting is bright, which helps in identifying the objects around you.
 
-By following these tactile cues, you should be able to navigate to the leaf vegetables and pick them up. If you need further assistance, don't hesitate to ask the staff or other shoppers for help.",17.34005880355835
+By following these tactile cues, you should be able to navigate to the leaf vegetables and pick them up. If you need further assistance, don't hesitate to ask the staff or other shoppers for help.",17.786328077316284
 4,mlx-community/gemma-3-4b-it-8bit,"Okay, let’s break down this scene to help you navigate to the leaf vegetables. I’ll focus on tactile cues – things you can feel and relate to.
 
 **Overall Impression:**
@@ -340,7 +340,7 @@ The image shows a very large, modern supermarket. It’s bright and open, with a
 **To help me give you even more precise guidance, could you tell me:**
 
 *   **Are you facing the display directly, or are you slightly to the side?** (This will help me adjust the direction.)
-*   **Are there any other features you can identify nearby, like a checkout counter or a specific brand display?**",42.485207080841064
+*   **Are there any other features you can identify nearby, like a checkout counter or a specific brand display?**",37.28091502189636
 4,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"Certainly! Based on the image, the leaf vegetables are located in the center of the scene. Here’s a step-by-step guide using tactile cues:
 
 1. **Start at the entrance**: Begin at the entrance of the market, where you can feel the smooth, tiled floor. The entrance is on the left side of the image.
@@ -353,7 +353,7 @@ The image shows a very large, modern supermarket. It’s bright and open, with a
 
 5. **Pick up the leaf vegetables**: Once you have located the leaf vegetables, you can reach out and pick them up. The vegetables are placed on the table, so you can feel the texture and shape of the leaves.
 
-If you need further assistance, feel free to ask!",32.42841196060181
+If you need further assistance, feel free to ask!",28.602207899093628
 4,mlx-community/MiniCPM-V-4.6-mxfp8,"<think>
 Okay, the user is someone with statutory blindness who needs tactile cues to find leaf vegetables. Let me check the image. The scene is a market with various produce sections. I need to focus on the area with leaf vegetables.
 
@@ -381,8 +381,8 @@ To assist you in locating the leaf vegetables, I’ll guide you using tactile cu
    - Step toward the area with the large, rectangular display table covered in a patterned cloth. This is typically where leafy vegetables are presented.  
    - Look for items that are **spread out in a way that shows their freshness**—the leaves should appear vibrant and unblemished.
 
-By following these tactile cues, you can navigate to the section with the leaf vegetables. Let me know if you need further clarification!",14.31345796585083
-4,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To reach the leafy vegetables, you would need to move towards the left side of the image, and then slightly to the right. You should also move forward a bit to reach the vegetables. ",15.0154390335083
+By following these tactile cues, you can navigate to the section with the leaf vegetables. Let me know if you need further clarification!",8.049324989318848
+4,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To reach the leafy vegetables, you would need to move towards the left side of the image, and then slightly to the right. You should also move forward a bit to reach the vegetables. ",12.482486963272095
 5,mlx-community/deepseek-vl2-small-4bit,"Based on the image, here are the steps you can follow to pick up bread:
 
 1. **Locate the Bread Section**: The bread is displayed on the lower shelves of the refrigerated section. Look for the section with the most variety of bread, which is on the bottom shelves.
@@ -397,7 +397,7 @@ By following these tactile cues, you can navigate to the section with the leaf v
 
 6. **Proceed to Checkout**: Once you have the bread, proceed to the checkout area to complete your purchase.
 
-Remember to ask for assistance if you need help navigating the store or if you have any other questions.",18.807281970977783
+Remember to ask for assistance if you need help navigating the store or if you have any other questions.",16.730538845062256
 5,mlx-community/gemma-3-4b-it-8bit,"Okay, let's figure out how to navigate this bakery! Here's a breakdown of the scene using tactile cues to help you find the bread:
 
 **Overall Layout:**
@@ -426,7 +426,7 @@ Remember to ask for assistance if you need help navigating the store or if you h
 **To help me guide you more precisely, could you tell me:**
 
 *   **Which direction are you facing?** (Left, Right, Straight Ahead)
-*   **Can you tell me if there are any noticeable textures or patterns on the shelves themselves?** (e.g., are they smooth, ribbed, or have any raised markings?)",34.036628007888794
+*   **Can you tell me if there are any noticeable textures or patterns on the shelves themselves?** (e.g., are they smooth, ribbed, or have any raised markings?)",35.302074909210205
 5,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"Certainly! Here’s how you can navigate to the bread section using tactile cues:
 
 1. **Identify the Bread Section**: The bread section is on the left side of the image. It is a large display with multiple shelves filled with various types of bread and pastries.
@@ -439,7 +439,7 @@ Remember to ask for assistance if you need help navigating the store or if you h
 
 5. **Retrieve the Bread**: Once you have the bread in your hand, you can use your cane to guide you to the checkout area or to the cart if you are using one.
 
-If you need further assistance, feel free to ask!",31.08681607246399
+If you need further assistance, feel free to ask!",31.159698247909546
 5,mlx-community/MiniCPM-V-4.6-mxfp8,"<think>
 Okay, the user is someone with statutory blindness who needs help finding bread in the image. They want tactile cues. Let me start by analyzing the scene.
 
@@ -474,5 +474,5 @@ To assist you in locating and picking up bread, I’ll guide you using tactile c
 
 4. **Look for labeled areas**: The sections marked with ""必买"" (must buy) likely contain popular or easily accessible bread. These areas are often more prominently displayed, making them easier to reach.
 
-By focusing on the **trays with visible bread**, the **texture of the packaging**, and the **arrangement of the items**, you can guide your tactile exploration to find the bread you need. Let me know if you’d like further details on any specific part of the scene!",11.65349292755127
-5,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To pick up bread, you would typically reach out with your left hand, as that is the dominant hand for most people. If you're right-handed, you would use your right hand. ",14.487294912338257
+By focusing on the **trays with visible bread**, the **texture of the packaging**, and the **arrangement of the items**, you can guide your tactile exploration to find the bread you need. Let me know if you’d like further details on any specific part of the scene!",11.209702730178833
+5,mlx-community/llava-v1.6-mistral-7b-4bit,"Sure, I can help you with that. To pick up bread, you would typically reach out with your left hand, as that is the dominant hand for most people. If you're right-handed, you would use your right hand. ",12.653877019882202

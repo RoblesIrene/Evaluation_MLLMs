@@ -90,11 +90,5 @@ class Benckmark:
         self.prediction = response.text
         return self.prediction, self.time
 
-
-
-    
-
-
-
         
         

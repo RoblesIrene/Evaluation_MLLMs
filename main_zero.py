@@ -3,7 +3,7 @@ import json
 import pandas as pd
 
 # Read the propmts from the json file
-with open('prompts_small_test.json') as file:
+with open('prompts.json') as file:
     prompts = json.load(file)
 
 # List with the models to test
@@ -22,7 +22,7 @@ total_metrics = []
 for dict in prompts:
     index = dict['index']
     prompt = dict['question']
-    image = f'/Users/robles/Desktop/practicas/evaluation_mllms/Evaluation_MLLMs/images_small_test/{index}.jpg'
+    image = f'/Users/robles/Desktop/practicas/evaluation_mllms/Evaluation_MLLMs/images_supermarket/{index}.jpg'
     index_metrics = {}
     for model in models:
         print(f'>>> Index: {index} | Model: {model}')
@@ -37,7 +37,6 @@ for dict in prompts:
 columns = ['Index/ Prompt', 'Model', 'Prediction', 'Time of Response']
 rows = []
 
-
 # total_metrics = [{model: [prediction , time], model_1, [prediction, time]...}, {model: [prediction , time], model_1, [prediction, time]...}]
 #                   index_0                                                       index_1
 
@@ -50,7 +49,19 @@ for i in total_metrics:
     cont_indexes += 1
 
 df_eval_mllms = pd.DataFrame(rows, columns = columns)
-df_eval_mllms.to_csv('eval_mllms_small_test.csv', index = False)
+df_eval_mllms.to_csv('eval_mllms_zero.csv', index = False)
+
+def count_words(text):
+    '''
+    Function for counting the words of a prediction
+    '''
+    return len(str(text).split())
+# Add a new column with thw number of words for the prediction
+df_eval_mllms['Words Count'] = df_eval_mllms['Prediction'].apply(count_words)
+# Calculate metrics for each model 
+df_metrics_small = df_eval_mllms.groupby('Model').agg(Model_ID = ('Model', 'first' ), Mean_Time = ('Time of Response', 'mean'), Mean_Words = ('Words Count', 'mean'))
+# Save all in a .csv format 
+df_metrics_small.to_csv('metrics_zero.csv', index = False)
 
 
 
