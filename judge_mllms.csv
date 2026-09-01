@@ -1,0 +1,178 @@
+Index,Model,Response Judge
+0,mlx-community/deepseek-vl2-small-4bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The ground truth indicates the item is at the top right, while the prediction describes it as being in the bottom right section of the rack.""
+}"
+0,mlx-community/gemma-3-4b-it-8bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not guide the user to the top right location as described in the ground truth. Instead, it focuses on tactile cues and color identification without mentioning the top right direction.""
+}"
+0,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""True"",
+    ""Status"": ""Correct""
+}"
+0,mlx-community/MiniCPM-V-4.6-mxfp8,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""True"",
+    ""Status"": ""Correct""
+}"
+0,mlx-community/llava-v1.6-mistral-7b-4bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The ground truth indicates the item is at the top right, while the prediction suggests it is in the middle of the shelf towards the left side of the image.""
+}"
+1,mlx-community/deepseek-vl2-small-4bit,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the ground truth in terms of both object and direction. The ground truth specifies finding an item at the front after a specific navigation sequence, while the prediction focuses on finding frozen items in refrigerators on the right side of the image.""
+}"
+1,mlx-community/gemma-3-4b-it-8bit,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the ground truth in terms of both object and direction. The ground truth specifies moving forward and turning right to reach an item at the front, while the prediction describes navigating to the frozen foods on the right side of the store.""
+}"
+1,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the ground truth in terms of the object or direction. The ground truth describes finding an item in a specific location after walking a certain path, while the prediction describes finding frozen items in a freezer section, which is a different object and location.""
+}"
+1,mlx-community/MiniCPM-V-4.6-mxfp8,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The ground truth describes a specific path involving steps and directions to reach an item, while the prediction focuses on guiding the user to a different set of objects (refrigerated displays) using tactile cues. The objects and directions described in the prediction do not match the ground truth.""
+}"
+1,mlx-community/llava-v1.6-mistral-7b-4bit,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the ground truth in terms of direction or object. The ground truth instructs to move forward and turn right to reach an item at the front, while the prediction suggests moving left to find frozen items.""
+}"
+2,mlx-community/deepseek-vl2-small-4bit,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the ground truth in terms of direction and object. The ground truth specifies that the item is to the left after moving forward 3 steps, while the prediction describes the apples as being in the middle of the image, slightly to the right. Additionally, the ground truth mentions specific fruit containers and the order of fruits, while the prediction focuses on the arrangement of green and red apples.""
+}"
+2,mlx-community/gemma-3-4b-it-8bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not guide the user to the left as specified in the ground truth. Instead, it describes a detailed navigation through a large grocery store to locate the apples, which is not consistent with the ground truth's simpler and more direct instruction.""
+}"
+2,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The ground truth specifies that the item is to the left, while the prediction describes the apples as being in the middle section of the fruit display.""
+}"
+2,mlx-community/MiniCPM-V-4.6-mxfp8,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not guide the user to the left as specified in the ground truth. Instead, it focuses on the central fruit area, which is not consistent with the direction provided.""
+}"
+2,mlx-community/llava-v1.6-mistral-7b-4bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction describes moving the hand towards the left side of the image and slightly forward and to the right, which does not align with the ground truth of the item being to the left and forward. Additionally, moving towards the bottom of the image contradicts the ground truth.""
+}"
+3,mlx-community/deepseek-vl2-small-4bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the direction specified in the ground truth. The ground truth indicates the item is at the 'middle lower' position after moving forward and turning right, while the prediction describes the cabbage as being on the right side of the aisle and accessible from the front of the stand.""
+}"
+3,mlx-community/gemma-3-4b-it-8bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction describes the cabbage as being on the right side of the shelving unit, while the ground truth indicates it is in the middle lower position relative to the user's perspective after moving forward and turning right.""
+}"
+3,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The ground truth specifies the cabbage is in the middle lower direction relative to the body's perspective after moving forward and turning right. The prediction describes the cabbage as being on the right side of the image and on the lower shelf, which does not align with the middle lower direction specified in the ground truth.""
+}"
+3,mlx-community/MiniCPM-V-4.6-mxfp8,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction describes the cabbage as being in the lower right part of the main vegetable display, while the ground truth specifies it is in the middle lower position after moving forward and turning right. The directions do not align.""
+}"
+3,mlx-community/llava-v1.6-mistral-7b-4bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The ground truth directs the user to move forward and turn right, placing the cabbage in the middle lower position. The prediction suggests moving left and slightly forward, which does not align with the ground truth direction.""
+}"
+4,mlx-community/deepseek-vl2-small-4bit,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the ground truth in terms of both object and direction. The ground truth specifies finding leafy vegetables after encountering cylindrical vegetables and chives, while the prediction focuses on tactile cues and signage without mentioning the specific sequence of objects or directions.""
+}"
+4,mlx-community/gemma-3-4b-it-8bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not guide the user to the correct direction as described in the ground truth. The ground truth instructs the user to move forward 5 steps, turn left 45 degrees, and then navigate to the front. The prediction does not mention these specific directions and instead suggests a general walk forward and a slight turn to the right.""
+}"
+4,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the direction described in the ground truth. The ground truth instructs to move forward 5 steps, turn left 45 degrees, and then proceed to the right of cylindrical vegetables to find the leafy vegetables at the front. The prediction, however, describes moving forward and locating the leaf vegetables in the center of the scene without following the specified directions.""
+}"
+4,mlx-community/MiniCPM-V-4.6-mxfp8,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not align with the ground truth direction. The ground truth instructs the user to move forward 5 steps, turn left 45 degrees, and then navigate to the right of cylindrical vegetables to find leafy greens. The prediction does not mention these specific directions and instead focuses on guiding the user to a general area with leafy vegetables.""
+}"
+4,mlx-community/llava-v1.6-mistral-7b-4bit,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the direction described in the ground truth. The ground truth instructs to move forward 5 steps and turn left 45 degrees, then proceed in a specific direction to find the leafy vegetables. The prediction suggests moving towards the left side of the image and then slightly to the right, which does not align with the body-relative navigation provided in the ground truth.""
+}"
+5,mlx-community/deepseek-vl2-small-4bit,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The ground truth specifies the item as being packaged in plastic bags with soft contents, likely referring to a soft food item. The prediction describes bread, which is a different object. Additionally, the direction is incorrect as the ground truth states the item is at the front, while the prediction describes a location on lower shelves.""
+}"
+5,mlx-community/gemma-3-4b-it-8bit,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the object described in the ground truth. The ground truth mentions plastic bags with soft contents, while the prediction describes bread. Additionally, the direction is not aligned as the prediction does not guide towards the front of the shelf as specified in the ground truth.""
+}"
+5,mlx-community/Qwen2.5-VL-7B-Instruct-8bit,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction describes bread in plastic bags on the left side of the image, while the ground truth specifies the item needed is in front and packaged in plastic bags, likely referring to a different product.""
+}"
+5,mlx-community/MiniCPM-V-4.6-mxfp8,"{
+    ""Correct Object"": ""True"",
+    ""Correct Direction"": ""True"",
+    ""Status"": ""Correct""
+}"
+5,mlx-community/llava-v1.6-mistral-7b-4bit,"{
+    ""Correct Object"": ""False"",
+    ""Correct Direction"": ""False"",
+    ""Status"": ""Incorrect"",
+    ""Reason"": ""The prediction does not match the object described in the ground truth. The ground truth mentions items packaged in plastic bags with soft contents, likely referring to bread or a similar soft food item. The prediction incorrectly assumes the object is bread and focuses on hand dominance rather than the location or characteristics of the item.""
+}"

@@ -2,6 +2,8 @@ from mlx_vlm import load, generate
 from mlx_vlm.prompt_utils import apply_chat_template
 from mlx_vlm.utils import load_config
 import time 
+from rouge_score import rouge_scorer
+import numpy as np
 
 # Class for checking if the model sees the image
 class ImageNotDetected(Exception):
@@ -89,6 +91,34 @@ class Benckmark:
         self.time = end_time - start_time
         self.prediction = response.text
         return self.prediction, self.time
+
+    def rouge_metrics(self, ans_gt):
+        '''
+        Calculate the ROUGE metric in order to measure strict ground truth against the model's prediction
+
+        Returns:
+            RG_1: Measures the number of the matching n_grams (1 gram) between the model's generated text and the ground truth
+            RG_2: Measures the number of the matching n_grams (2 grams) between the model's generated text and the ground truth
+            RG_L: Measures the longest common subsequence between the model's output and thr ground truth that both share
+        '''
+        candidate = self.prediction
+        reference = ans_gt
+        # Calculate the scores for rouge 1, 2 and L
+        scorer = rouge_scorer.RougeScorer(['rouge1', 'rouge2', 'rougeL'], use_stemmer = True)
+        scores = scorer.score(reference, candidate)
+        RG_1 = scores['rouge1'][2]
+        RG_2 = scores['rouge2'][2]
+        RG_L = scores['rougeL'][2]
+        return RG_1, RG_2, RG_L
+
+    def bert_score(self, ans_gt, scorer):
+        '''
+        Calculate the BERT score in order to measure semantic-level metrics betwen the ground truth and the model's prediction
+        '''
+        reference = ans_gt
+        candidate = self.prediction
+        precision, recall, f1 = scorer.score([candidate], [reference])
+        return f1.item()
 
         
         
