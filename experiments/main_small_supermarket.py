@@ -2,6 +2,7 @@ from src.evaluation import Benckmark
 import json 
 import pandas as pd
 from bert_score import BERTScorer
+import torch
 
 # Read the propmts from the json file
 path_prompts = '/Users/robles/Desktop/TFG/practicas/evaluation_mllms/Evaluation_MLLMs/src/prompts/prompts_supermarket.json'
@@ -25,6 +26,13 @@ models = [
     'Qwen/Qwen2.5-VL-7B-Instruct'
 ]
 
+if torch.cuda.is_available():
+    device = torch.device('cuda')
+elif torch.backends.mps.is_available():
+    device = torch.device('mps')
+else:
+    device = torch.device('cpu')
+
 # Load BERTScorer only once
 bert_scorer = BERTScorer(model_type = 'roberta-large', lang = 'en')
 
@@ -40,7 +48,7 @@ for dict in prompts:
     index_metrics = {}
     for model in models:
         print(f'Index: {index} | Model: {model}')
-        eval = Benckmark(model, prompt, 500, image)
+        eval = Benckmark(model, prompt, 500, image, device)
         model, processor  = eval.load_model() 
         prediction, time = eval.generate_answer(model, processor)
         R1, R2, RL = eval.rouge_metrics(dict_gt[index])
