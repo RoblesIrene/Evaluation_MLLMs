@@ -2,10 +2,11 @@ from src.evaluation import Benckmark
 import json 
 import pandas as pd
 from bert_score import BERTScorer
+import torch
 
 # Read the propmts from the json file
-path_prompts = '/Users/robles/Desktop/TFG/practicas/evaluation_mllms/Evaluation_MLLMs/src/prompts/prompts_domestic_homes.json'
-path_gt = '/Users/robles/Desktop/TFG/practicas/evaluation_mllms/Evaluation_MLLMs/data/ground_truth_homes.json'
+path_prompts = 'src/prompts/prompts_domestic_homes.json'
+path_gt = 'data/ground_truth_homes.json'
 with open(path_prompts) as file:
     prompts = json.load(file)
 # Read the ground truth from the json file
@@ -25,6 +26,13 @@ models = [
     'Qwen/Qwen2.5-VL-7B-Instruct'
 ]
 
+if torch.cuda.is_available():
+    device = torch.device('cuda')
+elif torch.backends.mps.is_available():
+    device = torch.device('mps')
+else:
+    device = torch.device('cpu')
+
 # Load BERTScorer only once
 bert_scorer = BERTScorer(model_type = 'roberta-large', lang = 'en')
 
@@ -35,11 +43,11 @@ total_metrics = []
 for dict in prompts:
     index = dict['index']
     prompt = dict['question']
-    image = f'/Users/robles/Desktop/TFG/practicas/evaluation_mllms/Evaluation_MLLMs/data/images_domestic_home/{index}.jpg'
+    image = f'data/images_domestic_home/{index}.jpg'
     index_metrics = {}
     for model in models:
         print(f'Index: {index} | Model: {model}')
-        eval = Benckmark(model, prompt, 500, image)
+        eval = Benckmark(model, prompt, 500, image, device)
         model, processor  = eval.load_model() 
         prediction, time = eval.generate_answer(model, processor)
         R1, R2, RL = eval.rouge_metrics(dict_gt[index])
@@ -76,7 +84,7 @@ df_eval_mllms['Words Count'] = df_eval_mllms['Prediction'].apply(count_words)
 # Calculate metrics for each model 
 df_metrics = df_eval_mllms.groupby('Model').agg(Model_ID = ('Model', 'first' ), Mean_Time = ('Time of Response', 'mean'), Mean_Words = ('Words Count', 'mean'), R1 = ('R1', 'mean'), R2 = ('R2', 'mean'), RL = ('RL', 'mean'), BERTscore = ('BERTScore', 'mean'))
 # Save all in a .csv format 
-path_results = '/Users/robles/Desktop/TFG/practicas/evaluation_mllms/Evaluation_MLLMs/results/home_zero_metrics.csv'
+path_results = 'results/home_zero_metrics.csv'
 df_metrics.to_csv(path_results, index = False)
 
 

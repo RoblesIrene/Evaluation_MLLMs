@@ -5,8 +5,8 @@ from bert_score import BERTScorer
 import torch 
 
 # Read the propmts from the json file
-path_prompts = '/Users/robles/Desktop/TFG/practicas/evaluation_mllms/Evaluation_MLLMs/src/prompts/prompts_supermarket.json'
-path_gt = '/Users/robles/Desktop/TFG/practicas/evaluation_mllms/Evaluation_MLLMs/data/ground_truth_supermarket.json'
+path_prompts = 'src/prompts/prompts_supermarket.json'
+path_gt = 'data/ground_truth_supermarket.json'
 with open(path_prompts) as file:
     prompts = json.load(file)
 # Read the ground truth from the json file
@@ -44,7 +44,7 @@ total_metrics = []
 for dict in prompts:
     index = dict['index']
     prompt = dict['question']
-    image = f'/Users/robles/Desktop/TFG/practicas/evaluation_mllms/Evaluation_MLLMs/data/images_supermarket/{index}.jpg'
+    image = f'data/images_supermarket/{index}.jpg'
     index_metrics = {}
     for model in models:
         print(f'Index: {index} | Model: {model}')
@@ -85,7 +85,7 @@ df_eval_mllms['Words Count'] = df_eval_mllms['Prediction'].apply(count_words)
 # Calculate metrics for each model 
 df_metrics = df_eval_mllms.groupby('Model').agg(Model_ID = ('Model', 'first' ), Mean_Time = ('Time of Response', 'mean'), Mean_Words = ('Words Count', 'mean'), R1 = ('R1', 'mean'), R2 = ('R2', 'mean'), RL = ('RL', 'mean'), BERTscore = ('BERTScore', 'mean'))
 # Save all in a .csv format 
-path_results = '/Users/robles/Desktop/TFG/practicas/evaluation_mllms/Evaluation_MLLMs/results/supermarket_zero_metrics.csv'
+path_results = 'results/supermarket_zero_metrics.csv'
 df_metrics.to_csv(path_results, index = False)
 
 
