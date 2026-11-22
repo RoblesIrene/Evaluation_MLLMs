@@ -50,7 +50,7 @@ class Benckmark:
         # Llava
         elif MODEL_ID == 'xtuner/llava-phi-3-mini-hf':
             model =  LlavaForConditionalGeneration.from_pretrained(MODEL_ID, torch_dtype = torch.float16, low_cpu_mem_usage = True).to(self.device)
-            processor = AutoProcessor.from_pretrained(MODEL_ID)
+            processor = AutoProcessor.from_pretrained(MODEL_ID, patch_size = model.config.vision_config.patch_size, vision_feature_select_strategy = model.config.vision_feature_select_strategy, num_additional_image_tokens = 1)
         # MiniCPM
         elif MODEL_ID == 'openbmb/MiniCPM-V-4.6':
             model = AutoModelForImageTextToText.from_pretrained(MODEL_ID, torch_dtype = torch.bfloat16, device_map = self.device)

@@ -25,7 +25,6 @@ cycler==0.12.1
 datasets==5.1.0
 debugpy==1.8.22
 decorator==5.3.1
-deepseek-vl2 @ git+https://github.com/deepseek-ai/DeepSeek-VL2.git@ef9f91e2b6426536b83294c11742c27be66361b1
 defusedxml==0.7.1
 dill==0.4.1
 einops==0.8.2
@@ -40,7 +39,7 @@ h11==0.16.0
 hf-xet==1.8.0
 httpcore2==2.14.0
 httpx2==2.14.0
-huggingface-hub==0.36.2
+huggingface-hub>=1.31.0,<3.0
 idna==3.20
 ipykernel==7.3.0
 ipython==8.39.0
@@ -111,14 +110,14 @@ stack-data==0.6.3
 starlette==1.7.0
 sympy==1.14.0
 timm==1.0.30
-tokenizers==0.15.2
+tokenizers
 tomli==2.5.0
 torch==2.14.1
 torchvision==0.29.2
 tornado==6.5.10
 tqdm==4.70.1
 traitlets==5.16.1
-transformers==4.39.3
+transformers
 truststore==0.10.5
 typer==0.27.3
 typing-extensions==4.16.0
