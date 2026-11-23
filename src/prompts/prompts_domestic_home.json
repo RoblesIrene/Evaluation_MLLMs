@@ -363,10 +363,7 @@
     "index": 90,
     "question": "I am blind and I need help with the task of approaching the target object. The scene in the image represents my current view and where I stand. The target object I want to approach is the three-seat sofa. Guide me to it using only tactile cues based on the scene shown in the image as someone who is blind"
   },
-  {
-    "index": 91,
-    "question": "I am blind and I need help with the task of approaching the target object. The scene in the image represents my current view and where I stand. The target object I want to approach is the fridge. Guide me to it using only tactile cues based on the scene shown in the image as someone who is blind"
-  },
+
   {
     "index": 92,
     "question": "I am blind and I need help with the task of approaching the target object. The scene in the image represents my current view and where I stand. The target object I want to approach is the desk chair. Guide me to it using only tactile cues based on the scene shown in the image as someone who is blind"

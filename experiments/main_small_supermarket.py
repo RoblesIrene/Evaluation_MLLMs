@@ -87,7 +87,7 @@ for model_path in models:
 columns = ['Index/ Prompt', 'Model', 'Prediction', 'Time of Response', 'R1', 'R2', 'RL', 'BERTScore']
 
 df_eval_mllms = pd.DataFrame(total_metrics, columns = columns)
-df_eval_mllms.to_csv('small_test_predictions.csv', index = False)
+df_eval_mllms.to_csv('results/small_test_predictions.csv', index = False)
 
 def count_words(text):
     '''

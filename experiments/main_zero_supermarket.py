@@ -3,6 +3,7 @@ import json
 import pandas as pd
 from bert_score import BERTScorer
 import torch 
+import gc
 
 # Read the propmts from the json file
 path_prompts = 'src/prompts/prompts_supermarket.json'
@@ -34,46 +35,48 @@ else:
     device = torch.device('cpu')
 
 print(f'Device: {device}')
-# Load BERTScorer only once
-bert_scorer = BERTScorer(model_type = 'roberta-large', lang = 'en')
+# Load BERTScorer only once and in the CPU
+bert_scorer = BERTScorer(model_type = 'roberta-large', lang = 'en', device = 'cpu')
 
 # List to save all the metrics for each image 
 total_metrics = []
 
-
-for dict in prompts:
-    index = dict['index']
-    prompt = dict['question']
-    image = f'data/images_supermarket/{index}.jpg'
+for model_path in models:
+    first_prompt = prompts[0]['question']
+    first_image = f'data/images_supermarket/0.jpg'
+    loader = Benckmark(model_path, first_prompt, 500, first_image, device)
+    model, processor  = loader.load_model() 
     index_metrics = {}
-    for model in models:
-        print(f'Index: {index} | Model: {model}')
-        eval = Benckmark(model, prompt, 500, image, device)
-        model, processor  = eval.load_model() 
-        prediction, time = eval.generate_answer(model, processor)
-        R1, R2, RL = eval.rouge_metrics(dict_gt[index])
-        bertScore = eval.bert_score(dict_gt[index], bert_scorer)
-        print(f'\tPrediciton: {prediction}')
-        index_metrics[model] = [prediction, time, R1, R2, RL, bertScore]
-    total_metrics.append(index_metrics)
+
+    for dict in prompts:
+        index = dict['index']
+        prompt = dict['question']
+        image = f'data/images_supermarket/{index}.jpg'
+        print(f'Index: {index} | Model: {model_path}')
+        eval_obj = Benckmark(model_path, prompt, 500, image, device)
+        prediction, time = eval_obj.generate_answer(model, processor)
+        R1, R2, RL = eval_obj.rouge_metrics(dict_gt[index])
+        bertScore = eval_obj.bert_score(dict_gt[index], bert_scorer)
+        total_metrics.append([index, model_path, prediction, time, R1, R2, RL, bertScore])
+
+        # Clean cache for each image
+        if device.type == 'mps':
+            torch.mps.empty_cache()
+        else:
+            torch.cuda.empty_cache()
+
+    # Destroy the model before load the next one in order to avoid GPS backend out of memory
+    del model, processor, loader, eval_obj
+    gc.collect()
+    if device.type == 'mps':
+        torch.mps.empty_cache()
+    else:
+        torch.cuda.empty_cache()
 
 # Save all the metrics in a .csv format
 columns = ['Index/ Prompt', 'Model', 'Prediction', 'Time of Response', 'R1', 'R2', 'RL', 'BERTScore']
-rows = []
-
-# total_metrics = [{model: [prediction , time], model_1, [prediction, time]...}, {model: [prediction , time], model_1, [prediction, time]...}]
-#                   index_0                                                       index_1
-
-cont_indexes = 0  
-for i in total_metrics:
-    # i = {model: [prediction , time], model_1, [prediction, time]...}
-    for key, value in i.items():
-        row = [cont_indexes, key, value[0], value[1], value[2], value[3], value[4], value[5]]
-        rows.append(row)
-    cont_indexes += 1
-
-df_eval_mllms = pd.DataFrame(rows, columns = columns)
-df_eval_mllms.to_csv('eval_mllms_small_test.csv', index = False)
+df_eval_mllms = pd.DataFrame(total_metrics, columns = columns)
+df_eval_mllms.to_csv('results/supermarket_predictions.csv', index = False)
 
 def count_words(text):
     '''
