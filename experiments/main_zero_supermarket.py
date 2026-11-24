@@ -1,4 +1,4 @@
-from src.evaluation import Benckmark
+from evaluation import Benckmark
 import json 
 import pandas as pd
 from bert_score import BERTScorer

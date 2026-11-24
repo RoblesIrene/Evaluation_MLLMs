@@ -3,7 +3,7 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 
 print('Importando librerías...')
-from src.evaluation import Benckmark
+from evaluation import Benckmark
 import json 
 import pandas as pd
 from bert_score import BERTScorer
