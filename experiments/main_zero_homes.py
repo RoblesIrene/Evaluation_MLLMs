@@ -1,4 +1,4 @@
-from evaluation import Benckmark
+from src.evaluation import Benckmark
 import json 
 import pandas as pd
 from bert_score import BERTScorer
@@ -75,7 +75,7 @@ for model_path in models:
 # Save all the metrics in a .csv format
 columns = ['Index/ Prompt', 'Model', 'Prediction', 'Time of Response', 'R1', 'R2', 'RL', 'BERTScore'] 
 df_eval_mllms = pd.DataFrame(total_metrics, columns = columns)
-df_eval_mllms.to_csv('results/home_predictions.csv', index = False)
+df_eval_mllms.to_csv('results/home_predictions_zero.csv', index = False)
 
 def count_words(text):
     '''
