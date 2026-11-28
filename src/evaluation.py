@@ -113,12 +113,12 @@ class Benckmark:
                     [{'role': 'user',
                       'content': f'<image>\n{self.prompt}'}],
                       tokenize = False,
-                      add_generation_propmt = True)
+                      add_generation_prompt = True)
             image_raw = Image.open(self.image).convert('RGB')
             inputs = processor(text = formatted_prompt, images = image_raw, return_tensors = 'pt').to(self.device, torch.float16)
             input_len = inputs['input_ids'].shape[-1]
             with torch.inference_mode():
-                response = model.generate(**inputs, max_new_tokens = self.max_tokens, do_sample = False, pad_token_id = processor.tokenizer.pad_token_id, eos_token_id = processor.tokenizer.eos_token_id)
+                response = model.generate(**inputs, max_new_tokens = self.max_tokens, do_sample = False, eos_token_id = [processor.tokenizer.eos_token_id, processor.tokenizer.convert_tokens_to_ids('<|end|>')])
             prediction = processor.tokenizer.decode(response[0][input_len:], skip_special_tokens = True)
             end_time = time.time()
             self.time = end_time - start_time
