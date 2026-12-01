@@ -1,4 +1,4 @@
-from src.evaluation import Benckmark
+from src.evaluation_few import Benckmark
 import json 
 import pandas as pd
 from bert_score import BERTScorer
@@ -6,7 +6,7 @@ import torch
 import gc
 
 # Read the propmts from the json file
-path_prompts = 'src/prompts/prompts_few_shot.json'
+path_prompts = 'src/prompts/prompts_few_home.json'
 path_gt = 'data/ground_truth_homes.json'
 with open(path_prompts) as file:
     prompts = json.load(file)
@@ -22,7 +22,6 @@ for dict in gts:
 # List with the models to test
 models = [
     'google/gemma-3-4b-it',
-    'xtuner/llava-phi-3-mini-hf',
     'openbmb/MiniCPM-V-4.6',
     'Qwen/Qwen2.5-VL-7B-Instruct'
 ]
@@ -41,16 +40,16 @@ bert_scorer = BERTScorer(model_type = 'roberta-large', lang = 'en', device = 'cp
 total_metrics = []
 
 for model_path in models:
-    first_prompt = prompts[0]['instruction'] + prompts[0]['question']
-    first_image = f'data/images_domestic_home/3.jpg'
+    first_prompt = prompts[0]['question']['user']
+    first_image = prompts[0]['question']['image']
     loader = Benckmark(model_path, first_prompt, 500, first_image, device)
     model, processor  = loader.load_model() 
     index_metrics = {}
 
     for dict in prompts:
-        index = dict['index']
-        prompt = dict['instruction'] + dict['question']
-        image = f'data/images_domestic_home/{index}.jpg'
+        index = dict['question']['index']
+        prompt = dict['question']['user']
+        image = dict['question']['image']
         print(f'Index: {index} | Model: {model_path}')
         eval_obj = Benckmark(model_path, prompt, 500, image, device)
         prediction, time = eval_obj.generate_answer(model, processor)
