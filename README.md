@@ -23,7 +23,7 @@ El repositorio contiene cuatro carpetas principales:
 
 ## Requisitos
 
-- Python 
+- Python 3.10.20
 - Mínimo 16 GB de RAM
 - GPU
 - Algunos modelos requieren aceptar su licencia en Hugging Face
